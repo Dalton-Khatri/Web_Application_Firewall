@@ -1,0 +1,6 @@
+{
+  "name": "ClearGate WAF",
+  "description": "Explainable Web Application Firewall dashboard and HTTP/HTTPS request analyzer for SQL injection, XSS, and path traversal detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
